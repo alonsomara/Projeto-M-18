@@ -1,0 +1,1 @@
+-Projeto desenvolvido no Pycharm para coleta de dados em Python.
