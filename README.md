@@ -1,1 +1,1 @@
--Projeto desenvolvido no Pycharm para coleta de dados em Python.
+-Projeto desenvolvido no módulo 18 utilizando o Pycharm para coleta de dados em Python.
